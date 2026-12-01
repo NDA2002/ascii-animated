@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Nitish" />
+  <title>Animated ASCII Portrait — Developed by Nitish</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="portrait" aria-label="An animated portrait drawn with ASCII characters"></canvas>
+
+  <!-- Shown only when no photo is embedded yet -->
+  <div id="welcome" hidden>
+    <pre class="ascii-title" aria-label="Animated ASCII Portrait">    ___    _   __ ____ __  ___ ___   ______ ______ ____
+   /   |  / | / //  _//  |/  //   | /_  __// ____// __ \
+  / /| | /  |/ / / / / /|_/ // /| |  / /  / __/  / / / /
+ / ___ |/ /|  /_/ / / /  / // ___ | / /  / /___ / /_/ /
+/_/  |_/_/ |_//___//_/  /_//_/  |_|/_/  /_____//_____/
+
+    ___    _____  ______ ____ ____    ____   ____   ____  ______ ____   ___    ____ ______
+   /   |  / ___/ / ____//  _//  _/   / __ \ / __ \ / __ \/_  __// __ \ /   |  /  _//_  __/
+  / /| |  \__ \ / /     / /  / /    / /_/ // / / // /_/ / / /  / /_/ // /| |  / /   / /
+ / ___ | ___/ // /___ _/ / _/ /    / ____// /_/ // _, _/ / /  / _, _// ___ |_/ /   / /
+/_/  |_|/____/ \____//___//___/   /_/     \____//_/ |_| /_/  /_/ |_|/_/  |_/___/  /_/</pre>
+    <p>Turn any photo into a living, breathing portrait made of characters.<br />
+       Your photo stays on your computer: nothing is uploaded.</p>
+    <label class="button">Choose a photo<input id="picker" type="file" accept="image/*" hidden /></label>
+    <p class="small">or drop one anywhere on this page</p>
+    <p class="small">Developed by Nitish</p>
+  </div>
+
+  <div id="toast" hidden></div>
+  <div id="credit">Developed by Nitish</div>
+
+  <audio id="bg-song" src="song.weba" loop preload="auto"></audio>
+
+  <script src="portrait.js"></script>
+  <!-- Your own photo + settings (created by tools/embed-photo.js, never committed) -->
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>
